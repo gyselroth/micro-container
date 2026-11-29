@@ -303,16 +303,10 @@ class RuntimeContainer
         $args = [];
 
         foreach ($params as $param) {
-            if ($param->getType() && !$param->getType()->isBuiltin()) {
-                try {
-                    $type = new \ReflectionClass($param->getType()->getName());
-                } catch (\ReflectionException $e) {
-                    throw new \RuntimeException("Failed to resolve dependency: {$param->getType()->getName()}", 0, $e);
-                }
-            } else {
-                $type = null;
-            }
-
+            $type = $param->getType();
+            $type = ($type instanceof \ReflectionNamedType && !$type->isBuiltin())
+                ? new \ReflectionClass($type->getName())
+                : null;
             $param_name = $param->getName();
 
             $hint = $param->getType();
