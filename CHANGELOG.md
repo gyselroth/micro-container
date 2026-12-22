@@ -1,3 +1,9 @@
+## 3.0.0
+**Maintainer**: Sandro Aebischer <aebischer@gyselroth.com>\
+**Date**: Tue Dec 22 23:00:00 CET 2026
+
+* [FEATURE] Updated PHP to version 8.2
+
 ## 2.3.3
 **Maintainer**: Raffael Sahli <sahli@gyselroth.com>\
 **Date**: Tue Dec 03 15:00:22 CET 2019
