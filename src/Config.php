@@ -1,11 +1,10 @@
 <?php
 
 declare(strict_types=1);
-
 /**
  * Micro\Container
  *
- * @copyright   Copryright (c) 2018-2019 gyselroth GmbH (https://gyselroth.com)
+ * @copyright   Copyright (c) 2018-2026 gyselroth GmbH (https://gyselroth.com)
  * @license     MIT https://opensource.org/licenses/MIT
  */
 
@@ -99,7 +98,6 @@ class Config
      */
     protected function parseEnv(string $param, array $variables, int $key, string $type = 'string')
     {
-        $type = $type ?? 'string';
         $value = null;
 
         $env = getenv($variables[1][$key]);
